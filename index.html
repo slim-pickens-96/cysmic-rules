@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cysmic — Rules</title>
+<meta name="description" content="A fast, searchable rules reference for Cysmic, the sci-fi board game by Star Reach Games.">
+<meta name="theme-color" content="#05070d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Cysmic">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+
+<header class="hero">
+  <span class="eyebrow"><span class="dot"></span>Kepler-62e · Field Manual</span>
+  <h1 class="title">CYSMIC</h1>
+  <p class="subtitle">Every rule, searchable in a second. Built for the table when the planet starts coming apart.</p>
+  <div class="stats">
+    <div class="stat"><b>1–6</b><span>Players</span></div>
+    <div class="stat"><b>~20</b><span>Min / player</span></div>
+    <div class="stat"><b>14+</b><span>Ages</span></div>
+    <div class="stat"><b>6</b><span>Ship modules</span></div>
+  </div>
+</header>
+
+<div class="searchwrap">
+  <div class="searchbox">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path>
+    </svg>
+    <input id="search" type="search" placeholder="Search rules, cards, units…" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search the Cysmic rules">
+    <button id="clearBtn" type="button" aria-label="Clear search">✕</button>
+  </div>
+  <div class="searchmeta" id="searchmeta"></div>
+  <nav class="chips" id="chips" aria-label="Jump to a section"></nav>
+</div>
+
+<main id="main"></main>
+
+<div class="empty" id="empty">
+  <div class="big">◍</div>
+  <p><strong>No rules matched that.</strong></p>
+  <p>Try a shorter word — “fracture”, “shield”, “evacuate”, “blueprint”.</p>
+</div>
+
+<footer>
+  <p>Unofficial fan reference, condensed from the official Cysmic rulebook v1.0 (October 2025) for quick table lookup. Rules and game © Star Reach Games Inc. When this app and the rulebook disagree, the rulebook wins — <a href="https://drive.google.com/file/d/1fNTNt2nfyx68FqpQcWkjzCXje_zE_C7U/view" target="_blank" rel="noopener">read the official PDF</a>.</p>
+  <p class="sig">Fight · Build · Launch · Win</p>
+</footer>
+
+<button id="toTop" type="button" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path>
+  </svg>
+</button>
+
+<script src="data-core-a.js"></script>
+<script src="data-core-b.js"></script>
+<script src="data-ref-a.js"></script>
+<script src="data-ref-b.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

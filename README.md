@@ -1,6 +1,6 @@
 # Cysmic Rules
 
-A fast, offline, searchable rules reference for the board game **Cysmic** (Star Reach Games), built from the official **Cysmic Rulebook v1.0 (October 2025)** that is included in this repository.
+A fast, offline, searchable rules reference for the board game **Cysmic** (Star Reach Games), built from the official **Cysmic Rulebook v1.0 (October 2025)**.
 
 - **Rules entries**: about 120 short entries grouped by topic (setup, turn, Command Cards, Bonus Actions, units, combat, the Cysmograph, game modes, glossary, clarifications). Every entry cites the rulebook page it comes from. Only advice that the rulebook itself prints appears as a "Rulebook tip" or "Designer's note".
 - **Full-text rulebook search**: every search also looks through the complete rulebook text, page by page. Tap a result or any page badge to read that rulebook page.
@@ -22,7 +22,7 @@ Serve the repository root over HTTPS (for example with GitHub Pages) and open `i
 
 ## Updating the rules text
 
-`data-rulebook.js` is generated from the PDF:
+`data-rulebook.js` is generated from the official rulebook PDF, which is not stored in this repository. Put your copy in the repository folder and run:
 
 ```
 python3 tools/extract_rulebook.py Cysmic_Designer_Edition_-_RuleBook_Ver_1.0_-_FINAL_0_fq87.pdf data-rulebook.js

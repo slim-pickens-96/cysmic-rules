@@ -43,14 +43,37 @@
 
 <main id="main"></main>
 
+<section class="book" id="bookResults" hidden aria-labelledby="bookHead">
+  <div class="sec-head">
+    <span class="sec-num">PDF</span>
+    <h2 id="bookHead">In the rulebook</h2>
+    <span class="sec-count">full text, by page</span>
+  </div>
+  <div class="book-list" id="bookList"></div>
+</section>
+
 <div class="empty" id="empty">
   <div class="big">◍</div>
-  <p><strong>No rules matched that.</strong></p>
+  <p><strong>Nothing in the rulebook matched that.</strong></p>
   <p>Try a shorter word — “fracture”, “shield”, “evacuate”, “blueprint”.</p>
 </div>
 
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+  <div class="reader-panel">
+    <div class="reader-bar">
+      <h2 class="reader-title" id="readerTitle"></h2>
+      <button class="reader-close" type="button" aria-label="Close rulebook page">✕</button>
+    </div>
+    <div class="reader-body" id="readerBody"></div>
+    <div class="reader-nav">
+      <button id="readerPrev" type="button">← Previous page</button>
+      <button id="readerNext" type="button">Next page →</button>
+    </div>
+  </div>
+</div>
+
 <footer>
-  <p>Unofficial fan reference, condensed from the official Cysmic rulebook v1.0 (October 2025) for quick table lookup. Rules and game © Star Reach Games Inc. When this app and the rulebook disagree, the rulebook wins — <a href="https://drive.google.com/file/d/1fNTNt2nfyx68FqpQcWkjzCXje_zE_C7U/view" target="_blank" rel="noopener">read the official PDF</a>.</p>
+  <p>Unofficial fan reference built from the official Cysmic Rulebook v1.0 (October 2025). Every entry cites its rulebook page; tap the page number to read the rulebook's own text. Some numbers (unit attributes, card text, bonus action colors) are printed only on the cards and boards, not in the rulebook text. Rules and game © Star Reach Games Inc. When this app and the rulebook disagree, the rulebook wins — <a href="https://drive.google.com/file/d/1fNTNt2nfyx68FqpQcWkjzCXje_zE_C7U/view" target="_blank" rel="noopener">read the official PDF</a>.</p>
   <p class="sig">Fight · Build · Launch · Win</p>
 </footer>
 
@@ -64,6 +87,7 @@
 <script src="data-core-b.js"></script>
 <script src="data-ref-a.js"></script>
 <script src="data-ref-b.js"></script>
+<script src="data-rulebook.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

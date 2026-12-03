@@ -1,5 +1,5 @@
 /* Cysmic rules — offline cache */
-var CACHE = "cysmic-rules-v1";
+var CACHE = "cysmic-rules-v2";
 var ASSETS = [
   "./",
   "./index.html",
@@ -9,6 +9,7 @@ var ASSETS = [
   "./data-core-b.js",
   "./data-ref-a.js",
   "./data-ref-b.js",
+  "./data-rulebook.js",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
   "./icons/icon-512.png"

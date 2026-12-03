@@ -1,3 +1,6 @@
+/* Rules entries condensed from the Cysmic Rulebook v1.0 (October 2025).
+   Every entry cites the rulebook page(s) it comes from. "Rulebook tip" and
+   "Designer's note" boxes quote advice printed in the rulebook itself. */
 window.CYSMIC_SECTIONS = [
   {
     id: "objective",
@@ -8,41 +11,46 @@ window.CYSMIC_SECTIONS = [
       {
         id: "how-you-win",
         title: "How you win",
-        tags: "victory win launch objective humanity die complete",
+        page: "05, 36",
+        tags: "victory win launch objective humanity die complete modules evacuate",
         html: `
-          <p>There are <strong>no victory points</strong>. The first player to successfully <span class="k">Launch</span> their completed Colony Ship wins instantly, and the game ends.</p>
-          <p>At the <strong>end of your turn</strong> you may attempt a Launch when:</p>
-          <ul>
-            <li>all <strong>6 Modules</strong> of your Colony Ship are constructed, and</li>
-            <li>your Colony Ship is <strong>not</strong> sitting on a Devastated space.</li>
-          </ul>
-          <p>If every one of your Troops and Vehicles is already back in your Reserve, the Launch is <strong>automatic</strong>. If any are still out there — on the planet or held captive — you must roll the Humanity Die.</p>
-          <div class="note"><b>One escape.</b> The force of a single launch dooms everyone still on the surface. There is no second place.</div>
+          <p>There are <strong>no victory points</strong>. The first player to successfully <span class="k">Launch</span> their completed Colony Ship is the winner.</p>
+          <p>To win you must have a completed Colony Ship with <strong>all 6 Modules</strong> constructed, Evacuate all of your Units to your Reserve, and be able to Launch at the end of your turn.</p>
+          <p>If some of your Units are still on the planet or captured by opponents, you may roll the <strong>Humanity Die</strong> to see if your conscience will allow you to leave those Units behind. Doing so has consequences in future games (see Echoes of Humanity).</p>
         `
       },
       {
-        id: "three-engines",
-        title: "The three engines of your faction",
-        tags: "strategy basics soldiers miners speakers overview",
+        id: "complete-objective",
+        title: "How do you complete the objective?",
+        page: "05",
+        tags: "strategy basics soldiers miners speakers colony ship overview blueprints lorium influence",
         html: `
-          <table class="table">
-            <tr><th>Engine</th><th>What it does</th></tr>
-            <tr><td>Soldiers &amp; Powermechs</td><td>Start Combats and capture enemy Units. Captured Units are your leverage to buy <strong>Blueprints</strong>.</td></tr>
-            <tr><td>Miners &amp; Harvesters</td><td>Mine <strong>Lorium</strong> and Explore for <strong>Discovery Cards</strong>.</td></tr>
-            <tr><td>Speakers</td><td>Take control of Habitats, raising <strong>Influence</strong> so you can Recruit more and store more Lorium.</td></tr>
-            <tr><td>Colony Ship</td><td>Constructs Modules and Evacuates your Units for the Launch.</td></tr>
-          </table>
-          <p>Your 10 Command Cards are split into <span class="k">Tactic</span> cards (Recruit, Upgrade, Battle, Negotiate) and <span class="k">Unit</span> cards (one for each Unit type). Every turn you will <em>burn one and play one</em>, so you are always giving something up.</p>
+          <ol class="steps">
+            <li>Use your <strong>Soldiers and Powermechs</strong> to attack and capture enemy Units. Return them to their Factions for the Blueprints required to build your Colony Ship.</li>
+            <li>Use <strong>Miners and Harvesters</strong> to mine Lorium crystals and search for Discoveries across the planet surface. Use the Lorium to build Colony Ship Modules and Upgrade Troops to Vehicles.</li>
+            <li>Use <strong>Speakers</strong> to gain Influence over populated areas to increase your Lorium storage and Recruit more Troops.</li>
+            <li>Use your <strong>Colony Ship</strong> to construct Modules and Evacuate your Units so you can be the first one to Launch.</li>
+          </ol>
         `
       },
       {
-        id: "the-clock",
-        title: "The planet is the clock",
-        tags: "length game time cysmograph fracture collapse rounds",
+        id: "obstacles",
+        title: "Obstacles: human vs. human, human vs. nature",
+        page: "05",
+        tags: "obstacles conflict offense defensive passive planet collapse fracture",
         html: `
-          <p>You are racing other players <em>and</em> the planet. Tremors advance the Cysmograph; when it reaches the Fracture Zone, hexes collapse and Units die — sometimes in the middle of a battle, before anyone can capture anything.</p>
-          <p>Typical length: about <strong>6–8 rounds</strong> (under two cycles) at 1–3 players, and <strong>9–13 rounds</strong> at 4–6 players.</p>
-          <div class="note"><b>Designer's note.</b> Defensive, passive play usually ends in doom. You are supposed to go on the offence.</div>
+          <p><strong>Human vs. Human:</strong> players fight each other for Resources and take each other's Units as prisoners, using Captured Units as leverage to gain Colony Ship Module Blueprints. The rulebook warns: be prepared to go on the offense — defensive measures and passive tactics will typically end in doom.</p>
+          <p><strong>Human vs. Nature:</strong> as the planet destabilizes, the landscape collapses around you. The longer you play, the more accelerated the planet's instability becomes. Try to avoid terrain collapses and Fracture events.</p>
+        `
+      },
+      {
+        id: "game-length",
+        title: "Game length",
+        page: "01, 15",
+        tags: "length time rounds cycles minutes per player how long",
+        html: `
+          <p>The box cover lists <strong>1–6 players</strong>, <strong>20 minutes per player</strong>, ages <strong>14+</strong>.</p>
+          <div class="note"><b>Designer's note.</b> A typical game lasts around <strong>6–8 rounds</strong> (less than 2 cycles) for 1–3 players, and as many as <strong>9–13 rounds</strong> (2–3 cycles) for 4–6 players.</div>
         `
       }
     ]
@@ -52,134 +60,160 @@ window.CYSMIC_SECTIONS = [
     id: "setup",
     tag: "setup",
     chip: "Setup",
-    title: "Setup",
+    title: "Setup (Competitive Mode)",
     items: [
       {
         id: "setup-board",
         title: "Build the planet",
-        tags: "board setup hexes edge pieces colony city tiles ring",
+        page: "10",
+        tags: "board setup hexes edge pieces colony city tiles",
         html: `
           <ol class="steps">
-            <li>Unfold the Planet Game Board in the centre of the table, hexes side up.</li>
-            <li>Place the <strong>6 Edge pieces</strong> on top, connected in a ring, each covering the art printed beneath it.</li>
-            <li>Place the <strong>Colony City</strong> hex tile in the centre space.</li>
+            <li>Unfold the Planet Game Board in the center of the table with the hexes side face up.</li>
+            <li>Place the <strong>6 Planet Game Board Edge pieces</strong> on top of the board, connected together, each covering the same art as printed on the board.</li>
+            <li>Place the <strong>Colony City</strong> hex tile in the center space.</li>
           </ol>
-          <p>The board is two layers: the printed hex spaces underneath, and 127 hex tiles on top. Six concentric rings radiate out from Colony City — the ring number matters during Fractures.</p>
         `
       },
       {
         id: "setup-terrain",
-        title: "Lay the terrain in rings",
-        tags: "terrain stacks wetlands tundra savannah rocky forest desert 21 tiles ring placement",
+        title: "Lay the terrain hex tiles",
+        page: "10",
+        tags: "terrain stacks wetlands tundra savannah rocky forest desert 21 tiles ring placement 126",
         html: `
-          <p>Split the remaining <strong>126 terrain tiles</strong> into 6 stacks of 21 by the terrain printed on their backs: <span class="k">Wetlands</span> <span class="k">Tundra</span> <span class="k">Savannah</span> <span class="k">Rocky</span> <span class="k">Forest</span> <span class="k">Desert</span>.</p>
+          <p>Separate the remaining <strong>126 terrain hex tiles</strong> into 6 stacks of 21, by the terrain type printed on their backs: <span class="k">Wetlands</span> <span class="k">Tundra</span> <span class="k">Savannah</span> <span class="k">Rocky</span> <span class="k">Forest</span> <span class="k">Desert</span>.</p>
           <ol class="steps">
-            <li>Shuffle each stack face down.</li>
-            <li>From each stack, place <strong>6 tiles face up</strong> into the 6 edge spaces matching that terrain type.</li>
-            <li>Moving inward, place <strong>5</strong> more against the previous row, then 4, 3, 2 — one fewer each row until the final tile sits against Colony City.</li>
-            <li>Repeat for all six terrain types until all 126 tiles are placed, face up.</li>
+            <li>Shuffle each stack of 21 face down.</li>
+            <li>Per stack, randomly place <strong>6 tiles face up</strong> in the 6 edge spaces that match that terrain type on the planet edges.</li>
+            <li>Moving inward, randomly place <strong>5</strong> more against the prior tiles. Continue placing 1 less tile in each row until you place the final tile against the Colony City tile.</li>
+            <li>Do the same for all 6 terrain types until all 126 tiles are placed face up.</li>
           </ol>
-          <p>Every playthrough therefore produces a different planet, with the same six wedges of terrain around a central city.</p>
         `
       },
       {
         id: "setup-mountains-habitats",
         title: "Mountains and Habitats",
-        tags: "mountains habitat camp outpost settlement colony city value 1 2 3 5 buildings",
+        page: "10",
+        tags: "mountains habitat camp outpost settlement colony city value 1 2 3 5 buildings pipes 18 37",
         html: `
-          <p><strong>Mountains (18):</strong> each terrain type has a dominant colour. Place its 3 matching mountains on the 3 Mountain hexes of that terrain. Repeat for all six types.</p>
-          <p><strong>Habitats (37):</strong> per terrain type you place <strong>3 Camps (value 1)</strong>, <strong>2 Outposts (value 2)</strong> and <strong>1 Settlement (value 3)</strong> on their matching spaces. Then place the single <strong>Colony City (value 5)</strong> in the centre.</p>
-          <p>You can tell them apart by height and by the number of pipes on the structure — the shortest building with one pipe is a Camp.</p>
+          <p><strong>18 Mountain miniatures:</strong> each terrain type has a dominant terrain color. Find the 3 mountains sharing that color and place them on the 3 Mountain hex tiles in that terrain. Repeat for all 6 terrain types.</p>
+          <p><strong>37 Habitat miniatures:</strong> each terrain type has <strong>3 Camps, 2 Outposts and 1 Settlement</strong> — place each on its matching space. Place the <strong>1 Colony City</strong> Habitat on the Colony City space in the center.</p>
+          <p>A Habitat's value and type can be identified by its height and the number of pipes on the structure. The shortest building with 1 pipe is the Camp (value 1).</p>
         `
       },
       {
         id: "setup-cysmograph",
-        title: "Set the Cysmograph",
-        tags: "cysmograph tremor tokens track fracture zone player count stack",
+        title: "Cysmograph and Fracture Bag",
+        page: "10",
+        tags: "cysmograph tremor tokens track fracture zone player count stack bag 42",
         html: `
-          <p>Stand the Cysmograph Board at the edge of the planet board where everyone can reach it.</p>
-          <p>Put <strong>one Tremor Token on every numbered space higher than the player count</strong>, then stack the remaining tokens on the space matching the player count.</p>
-          <div class="note"><b>Example — 4 players.</b> One token on 6, one on 5, and the remaining 6 tokens stacked on 4.</div>
-          <p>Shuffle all <strong>42 Fracture Tokens</strong> into the Fracture Bag and keep it beside the board.</p>
+          <p>Place the Cysmograph Board against the edge of the Planet Game Board for easy reach.</p>
+          <p>Place <strong>one Tremor Token on each numbered space higher than the current player count</strong>. Then stack the remaining Tremor Tokens together on the space matching the player count.</p>
+          <div class="note"><b>Example — 4 players.</b> One Tremor Token on the 6 space, one on the 5 space, and the 6 remaining tokens in a single stack on the 4 space.</div>
+          <p>Place all <strong>42 Fracture Tokens</strong> inside the Fracture Bag and place the bag near the Cysmograph Board.</p>
         `
       },
       {
         id: "setup-decks",
-        title: "Shared decks and supplies",
-        tags: "discovery relic cards deck 111 54 molten core espionage lorium tokens dice markers",
+        title: "Decks and supplies",
+        page: "11",
+        tags: "discovery relic cards deck 111 54 molten core espionage lorium tokens dice markers supply",
         html: `
           <ul>
-            <li><strong>Discovery Deck:</strong> shuffle all 111 Discovery Cards. For a first game you <em>may</em> set aside the 40 cards with the Molten Core icon (including the 12 Planetary Event cards), but the designer recommends playing with them. Remove the 6 Espionage cards unless you are using the Espionage Expansion.</li>
-            <li><strong>Relic Deck:</strong> shuffle all 54 Relic Cards. Remove the Espionage Relic unless playing that expansion.</li>
-            <li><strong>Supplies within reach:</strong> Relic Tokens, Lorium Tokens, Combat Markers, and the dice — red Military D12s, yellow Support D12s, blue Attacker Strike Die, green Defender Strike Die, and the Humanity Die.</li>
+            <li><strong>Discovery Cards:</strong> shuffle all 111 Discovery Cards to form the face-down Discovery Deck. For your first game you may remove the 40 cards with the Molten Core symbol, but it is recommended to play with them. This includes the 12 Planetary Event Discovery Cards. Remove the 6 cards with the Espionage symbol unless using the Espionage Expansion.</li>
+            <li><strong>Relic Cards:</strong> shuffle all 54 Relic Cards to form the face-down Relic Deck. For your first game you may remove the 6 Molten Core cards, but it is recommended to play with them. Remove the 1 Espionage card unless playing with the Espionage Expansion.</li>
+            <li><strong>Within reach of all players:</strong> Relic Tokens, Lorium Tokens, Combat Markers, Support Combat Dice, Military Combat Dice, Attacker Strike Dice, Defender Strike Dice, and the Humanity Die.</li>
           </ul>
+          <p class="fine">The component list on page 06 shows "Discovery Cards (x99)"; the setup step on page 11 says 111. Both are quoted as printed.</p>
         `
       },
       {
         id: "setup-player",
         title: "What each player takes",
-        tags: "components command board construction board blueprint tokens influence cube miniatures control flags",
+        page: "12",
+        tags: "components command board construction board blueprint tokens influence cube miniatures control flags player aid",
         html: `
-          <p>Each player takes:</p>
           <ul>
-            <li>1 <strong>Command Board</strong> (competitive side up) and 1 <strong>Construction Board</strong></li>
-            <li><strong>10 Command Cards</strong> (the Espionage Negotiate card is removed in a base game)</li>
-            <li><strong>6 Blueprint Tokens</strong>, 1 <strong>orange Influence Cube</strong>, 1 Player Aid</li>
-            <li>Miniatures in one colour: Colony Ship Launcher + 6 Modules, <strong>10 Soldiers</strong>, <strong>6 Miners</strong>, <strong>5 Speakers</strong>, <strong>2 Powermechs</strong>, <strong>2 Harvesters</strong>, <strong>7 Control Flags</strong></li>
+            <li>1 <strong>Command Board</strong> (Competitive/Euro-Mode side) and 1 <strong>Construction Board</strong></li>
+            <li><strong>10 Command Cards</strong> (remove the Espionage Negotiate card)</li>
+            <li><strong>6 Blueprint Tokens</strong> (1 of each color), 1 <strong>orange Influence Cube</strong>, 1 Competitive Player Aid</li>
+            <li>Miniatures in your player color: 1 Colony Ship Launcher, 6 Colony Ship Modules, <strong>10 Soldiers</strong>, <strong>6 Miners</strong>, <strong>5 Speakers</strong>, <strong>2 Powermechs</strong>, <strong>2 Harvesters</strong>, <strong>7 Control Flags</strong></li>
           </ul>
-          <p>Leave room above your Command Board — that is where you will place Burned and Played cards each turn.</p>
+          <div class="note"><b>Designer's note.</b> Leave room above your Command Board to place Command Cards along the top of the board during play.</div>
+          <p>Place the orange Influence Cube on the <strong>1</strong> space at the bottom of the Influence Track (your Faction then sets your Starting Influence).</p>
         `
       },
       {
         id: "setup-blueprints",
         title: "Set your Blueprint Tokens",
-        tags: "blueprint missing acquired token colours red x construction board",
+        page: "12",
+        tags: "blueprint missing acquired token colours red x construction board module activated",
         html: `
-          <p>Your six Blueprint Tokens sit in their matching slots on the Construction Board. Two sides: <span class="k">Missing</span> (red X) and <span class="k">Acquired</span>.</p>
+          <p>Place the Blueprint Tokens with the <span class="k">Missing</span> side (Red X) face up in each slot matching their name and color, on the <strong>right side</strong> of the slot (covering the green Module Activated icon). Then:</p>
           <ul>
-            <li>Flip <strong>your own colour</strong> to Acquired.</li>
-            <li>Flip tokens for <strong>colours not in play</strong> to Acquired.</li>
-            <li>Leave every <strong>opponent's colour</strong> showing Missing.</li>
+            <li>Flip the token matching <strong>your player color</strong> to its <span class="k">Acquired</span> side.</li>
+            <li>Flip the tokens matching player colors <strong>not in play</strong> to their Acquired side.</li>
           </ul>
-          <p>So in a 4-player game you should see four Missing red Xs — one for each rival you still have to out-negotiate. Place each token on the right side of its slot, covering the green Module Activated icon.</p>
+          <p>When set up correctly, each player sees a Red X on each Blueprint Token whose color matches an opposing player color in the game.</p>
+          <div class="note"><b>Example.</b> In a 4-player game with blue, grey, yellow and purple in play, every player shows their own color plus orange and green as Acquired.</div>
         `
       },
       {
         id: "setup-faction",
-        title: "Draft your faction",
-        tags: "faction draft cards abilities difficulty starting influence resources units",
+        title: "Select your Faction",
+        page: "12",
+        tags: "faction draft cards abilities difficulty starting influence resources units minimum player count",
         html: `
-          <p>Remove Faction Cards that require more players than you have, and Espionage factions if that expansion is not in play. Deal <strong>3 Faction Cards</strong> to each player; everyone keeps one and returns the other two.</p>
-          <p>Then follow the setup printed on the front of your card:</p>
-          <ul>
-            <li><strong>Starting Influence</strong> — set your orange cube on that value.</li>
-            <li><strong>Starting Resources</strong> — Lorium, Discovery Cards, Relic Cards, and any Habitats listed.</li>
-            <li><strong>Starting Units</strong> — Speakers, Miners and Soldiers by quantity.</li>
-          </ul>
-          <div class="note"><b>First game.</b> It is fine to ignore Faction Abilities while everyone learns. Once comfortable, use the abilities on the back.</div>
+          <ol class="steps">
+            <li>Return Faction Cards with the Espionage symbol (upper right) to the box.</li>
+            <li>Return Faction Cards requiring a minimum player count higher than the current number of players.</li>
+            <li>From those remaining, give each player <strong>3 Faction Cards</strong>. Each player selects one and returns the other two.</li>
+            <li>Each player follows the unique setup on the front of their Faction Card: <strong>Starting Influence</strong> (set your cube to that value), <strong>Starting Resources</strong> (Lorium, Discovery Cards, Relic Cards as indicated; Habitats — see placement), <strong>Starting Units</strong> (the three Troop types, by quantity).</li>
+          </ol>
+          <div class="note"><b>Designer's note.</b> For your first game you may ignore Faction Abilities depending on your comfort level. Once familiar, use the Abilities on the back. Be mindful of the Faction Difficulty.</div>
+          <p>If playing with Planetary Event Discovery Cards, return any drawn during setup to the deck and draw replacements, then reshuffle.</p>
         `
       },
       {
         id: "setup-placement",
-        title: "Place your faction on the planet",
-        tags: "starting terrain launcher deploy units adjacent habitat lakes mountains",
+        title: "Place your Faction on the planet",
+        page: "12",
+        tags: "starting terrain launcher deploy units adjacent habitat lakes mountains inner spaces",
         html: `
+          <p>Place your Colony Ship Launcher and Starting Units in spaces that are <strong>not Lakes or Mountains</strong>.</p>
           <ol class="steps">
-            <li>Choose one of the <strong>six terrain types</strong> that nobody else has taken — usually the one nearest your seat.</li>
-            <li>Place your <strong>Colony Ship Launcher</strong> in one of the inner spaces of that terrain.</li>
-            <li>If your faction lists a Habitat as a starting resource, put a Control Flag on a Habitat of that type anywhere in your terrain and raise your Influence by its value.</li>
-            <li>Place <strong>up to 3 starting Units</strong> in each space adjacent to your Launcher, and up to 3 in a space containing a Habitat you control.</li>
+            <li>Select one of the 6 terrain types not chosen by another player (typically closest to your seat, but you may choose any).</li>
+            <li>Place your <strong>Colony Ship Launcher</strong> in one of the inner 6 spaces within that terrain.</li>
+            <li>If your Faction lists a Habitat as a Starting Resource, place a Control Flag on a Habitat of that type anywhere within your starting terrain and increase your Influence by its value.</li>
+            <li>Place <strong>up to 3 starting Units</strong> in each space adjacent to your Launcher. You may also place up to 3 Units in the same space as a Habitat with your Control Flag.</li>
           </ol>
-          <p>Nothing may start on a <strong>Lake</strong> or <strong>Mountain</strong>.</p>
         `
       },
       {
         id: "setup-first-player",
-        title: "First player & the 2–3 player variant",
-        tags: "first player token launch button variant two three player blueprints",
+        title: "First Player",
+        page: "12",
+        tags: "first player token launch button",
         html: `
-          <p>Give the First Player Token — the clicky Launch Button — to the player <em>most like their faction character</em> in profession, personality, appearance or name.</p>
-          <p><strong>2–3 player variant:</strong> each player starts with their own Blueprint <em>plus</em> one (or two) more already Acquired. Because there are fewer rivals, you will need to gain a Blueprint from each opponent more than once to finish all six Modules.</p>
+          <p>Give the First Player Token (the Launch Button) to the player who is <strong>most like their Faction character</strong> (e.g., profession, personality, appearance, name).</p>
+        `
+      },
+      {
+        id: "setup-variant",
+        title: "2/3-player variant setup",
+        page: "13, 34",
+        tags: "variant two three player blueprints longer interactive",
+        html: `
+          <p>For a longer, more interactive game at smaller player counts:</p>
+          <ul>
+            <li><strong>3 players:</strong> each player may start with their own color Blueprint and <strong>one</strong> additional Blueprint Token Acquired side up.</li>
+            <li><strong>2 players:</strong> each player may start with their own color Blueprint and <strong>one (or two)</strong> additional Blueprint Tokens Acquired side up.</li>
+          </ul>
+          <p>Each player obtains each Blueprint from their opponents using normal methods but will need to gain a Blueprint from each opponent more than once. When a player can gain more than one Blueprint from a single Faction:</p>
+          <ul>
+            <li>Each time you trade Captured Units with that Faction, you may choose only one of those Blueprints.</li>
+            <li>Each time you Cyber Attack that Faction, you gain only one Blueprint that matches ANY of your Combat Die results.</li>
+          </ul>
         `
       }
     ]
@@ -193,117 +227,148 @@ window.CYSMIC_SECTIONS = [
     items: [
       {
         id: "turn-anatomy",
-        title: "Cycles, rounds and turns",
-        tags: "cycle round turn reset five 5 columns structure",
+        title: "Turns, rounds and cycles",
+        page: "14, 15",
+        tags: "cycle round turn reset five 5 columns structure active player",
         html: `
           <ul>
-            <li>A <strong>turn</strong> is one player performing all of their actions. That player is the <em>active player</em>.</li>
-            <li>A <strong>round</strong> is every player taking one turn, starting with the First Player and going clockwise.</li>
-            <li>A <strong>cycle</strong> is <strong>five rounds</strong> — five turns each.</li>
+            <li>A <strong>turn</strong> is when a player performs all of their Actions. The player taking their turn is the <em>active player</em>.</li>
+            <li>A <strong>round</strong> consists of each player performing one turn. The First Player goes first, then clockwise.</li>
+            <li>A <strong>cycle</strong> consists of <strong>five rounds</strong>. Players take five turns during a single cycle.</li>
           </ul>
-          <p>Your Command Board has five Command Columns, 001 to 005. Everyone uses the same column in the same round, starting at 001. So the whole table advances through the cycle together, and across five turns each player burns and plays 10 of their 10 cards.</p>
+          <p>Your Command Board has five Command Columns, numbered 001 to 005. Your first turn uses Column 001, progressing to 005. The same Command Column is current for all players during a round.</p>
+          <p>Each turn you Burn one card and Play one card. After three turns you have used 6 of your 10 cards; on your fifth and final turn of the cycle you have only 2 left — one must be Burned and the other Played.</p>
         `
       },
       {
         id: "turn-steps",
         title: "The seven steps, in order",
+        page: "16, 60",
         tags: "turn sequence order steps reclaim burn play resolve bonus launch discard",
         html: `
           <ol class="steps">
-            <li><strong>Reclaim a Command Card</strong> — optional, by discarding a Relic Card.</li>
-            <li><strong>Burn a Command Card</strong> face down in the current column.</li>
-            <li><strong>Play a Command Card</strong> face up on top of it.</li>
-            <li><strong>Perform the Played Card's Actions</strong>, top section to bottom.</li>
-            <li><strong>Perform a Bonus Action</strong> from the current column, matching an icon on your card.</li>
-            <li><strong>Launch</strong> — only if your Colony Ship is complete.</li>
-            <li><strong>All players discard surplus Resources.</strong></li>
+            <li><strong>Reclaim a Command Card</strong> (optional)</li>
+            <li><strong>Burn a Command Card</strong></li>
+            <li><strong>Play a Command Card</strong></li>
+            <li><strong>Perform Command Card Actions</strong></li>
+            <li><strong>Perform a Bonus Action</strong></li>
+            <li><strong>Launch</strong> (requires completed Colony Ship)</li>
+            <li><strong>All Players Discard Surplus Resources</strong></li>
           </ol>
-          <div class="warn">Step 7 applies to <b>everyone</b>, at the end of <b>every</b> turn — not just the active player. If you lose Influence or gain prisoners on someone else's turn, you may have to discard immediately.</div>
         `
       },
       {
         id: "turn-reclaim",
         title: "1 · Reclaim a Command Card",
+        page: "15, 16",
         tags: "reclaim relic discard return hand card",
         html: `
-          <p>At the start of your turn you may <strong>discard one Relic Card</strong> (active or inactive) to return any one of your Burned or Played Command Cards to your hand. You can play it this turn or later.</p>
+          <p>At the start of your turn, you may discard <strong>one</strong> of your active or inactive <strong>Relic Cards</strong> to return one of your Burned or Played Command Cards to your hand. You may Burn or Play that card this turn or on any later turn.</p>
           <ul>
-            <li>Only one Relic may be discarded this way per turn.</li>
-            <li>If you already hold all 10 Command Cards, skip this step.</li>
+            <li>You cannot discard more than one Relic Card during this step.</li>
+            <li>If you already have 10 Command Cards in your hand, skip this step.</li>
           </ul>
-          <p>This is the most overlooked line on the board. As the endgame closes, buying one key card back is often worth more than any Relic in your hand.</p>
+          <p>The rulebook calls this "an often-overlooked option available to all players at the start of their turns."</p>
         `
       },
       {
         id: "turn-burn-play",
         title: "2 & 3 · Burn and Play",
+        page: "14, 16",
         tags: "burn play facedown column slot hand planning",
         html: `
-          <p><strong>Burn:</strong> choose a card from your hand and place it <em>face down</em> in the current Command Column, above your Command Board. It does nothing. You may look at your own Burned cards at any time, but never show them.</p>
-          <p><strong>Play:</strong> choose a second card from your hand and place it <em>face up</em> directly on top of the Burned card, in the same column.</p>
-          <p>Both cards are now locked away until the end of the cycle. With 10 cards and 5 turns you will always have exactly 2 cards left in hand on the final turn — one to burn, one to play. Plan the order of your cards several turns ahead; the burn is a real cost, not a formality.</p>
+          <p><strong>Burn:</strong> select one Command Card from your hand and place it <em>face down</em> in the current Command Column, in the Command Card Slot above your Command Board. It has no effect. You cannot show your Burned cards to any opponent; you may look at your own at any time.</p>
+          <p><strong>Play:</strong> select one Command Card from your hand and place it <em>face up</em> on top of the card you just Burned, in the same Column.</p>
+          <div class="note"><b>Designer's note.</b> Burned and Played cards are not available for future turns once placed in a Command Card Slot. Planning ahead is essential.</div>
         `
       },
       {
         id: "turn-resolve",
-        title: "4 · Resolve the Played Card",
-        tags: "sections actions gear icon top bottom tactic unit unlocked",
+        title: "4 · Perform Command Card Actions",
+        page: "16",
+        tags: "sections actions gear icon top bottom tactic unit unlocked resolve skip tremor",
         html: `
-          <p>A Command Card is divided into <strong>Sections</strong>, each holding one or more <strong>Actions</strong> marked with a gear icon. Work from the top section down; you may skip any action with no effect.</p>
-          <p><strong>Tactic cards</strong> (Recruit, Upgrade, Battle, Negotiate): you may perform <strong>one action from each section</strong>, once each.</p>
-          <p><strong>Unit cards</strong> (Soldiers, Miners, Speakers, Powermechs, Harvesters, Colony Ship): <strong>every Unlocked Unit of that type</strong> may perform one action from each section.</p>
+          <p>A Command Card is divided into <strong>Sections</strong>, each with one or more Actions marked with a gear icon. In general, you may perform one Action from each Section, top to bottom. This is called <em>resolving</em> your Command Card.</p>
+          <p><strong>Tactic Command Card</strong> (Recruit, Upgrade, Battle, Negotiate):</p>
           <ul>
-            <li>If a section has one action, each Unit may perform it, one at a time, in any order you like.</li>
-            <li>If a section has two actions, each Unit picks either one — Units do not have to match.</li>
-            <li>All of your Units must finish (or decline) the current section before you move to the next.</li>
+            <li>Start with the topmost Section and proceed downward.</li>
+            <li>You may perform one Action from each Section.</li>
+            <li>You may choose to not perform any or all of the Actions.</li>
+          </ul>
+          <p><strong>Unit Command Card</strong> (Soldiers, Miners, Speakers, Powermechs, Harvesters, Colony Ship):</p>
+          <ul>
+            <li>Each of your <strong>Unlocked</strong> Units of the card's type may perform one Action from each Section.</li>
+            <li>One Action in a Section: each Unit may perform it, one at a time, in any order you choose.</li>
+            <li>Two Actions in a Section: each Unit may perform either one, regardless of what the others chose.</li>
+            <li>Each Unit performing an Action with a Tremor icon triggers a separate Tremor.</li>
+            <li>Units may skip a Section. All of your Unlocked Units of that type must perform — or decline — an Action from the current Section before you proceed to the next.</li>
           </ul>
         `
       },
       {
         id: "turn-bonus",
         title: "5 · Perform a Bonus Action",
-        tags: "bonus action icon column colour grey red blue green purple",
+        page: "15, 17",
+        tags: "bonus action icon column colour grey 29 six options",
         html: `
-          <p>After resolving your card, perform <strong>one Bonus Action from the current column</strong>. Its colour must match one of the Bonus Action icons along the bottom of the card you played.</p>
-          <p>Every card carries the <span class="k">Grey</span> icon, and the grey section offers four options — pick only one. Columns get steadily more powerful from left to right, so a turn later in the cycle gives you a better bonus for the same card.</p>
+          <p>After resolving your Played Command Card, you may perform <strong>one Bonus Action from the current Command Column</strong>. Its icon must match one of the Bonus Action Icons on the bottom of your Played Command Card.</p>
+          <ul>
+            <li>Your Command Board has <strong>29 unique Bonus Actions</strong>. Each Column has 6 options: 5 uniquely-colored Bonus Actions and one Grey section containing 4 Bonus Actions repeated in all 5 Columns.</li>
+            <li>Every Command Card includes the Grey Bonus Action Icon. If you select Grey, you must choose only <strong>one</strong> of the four options.</li>
+            <li>Bonus Actions become gradually more powerful from left to right across the board.</li>
+          </ul>
+          <p>See the <a href="#sec-bonus">Bonus Action reference</a>.</p>
         `
       },
       {
         id: "turn-launch-step",
         title: "6 · Launch",
+        page: "17",
         tags: "launch end of turn complete modules humanity die",
         html: `
-          <p>At the end of your turn, if all 6 Modules are built, you may attempt to Launch.</p>
+          <p>At the end of your turn, if your Colony Ship is completed (all 6 Modules constructed), you may attempt to Launch:</p>
           <ul>
-            <li><strong>Nobody left behind</strong> — the Launch succeeds automatically. You win.</li>
-            <li><strong>Anyone left behind</strong> — roll the Humanity Die. Meet or beat the number of stranded Units and you launch; fail and you may try again next turn.</li>
+            <li>If none of your Units are being left behind, the Launch automatically succeeds, and you win.</li>
+            <li>If any are being left behind, you may roll the Humanity Die. If you succeed, you win. Otherwise you may try again on future turns.</li>
           </ul>
-          <p>Full detail in <a href="#launching">Launching</a>.</p>
+          <p>See <a href="#sec-launching">Launching</a>.</p>
         `
       },
       {
         id: "turn-discard",
         title: "7 · All players discard surplus",
+        page: "17",
         tags: "discard limits hand size lorium relic captured holding capacity five",
         html: `
-          <p>Resource limits are <strong>infinite during a turn</strong> and enforced at the end of every turn. Reduce to:</p>
+          <p>All Resource limits are infinite during any player's turn, but at the end of <strong>each</strong> player's turn, <strong>all</strong> players must discard what they cannot store or hold:</p>
           <ul>
-            <li><strong>Discovery Cards:</strong> hand limit of 5</li>
-            <li><strong>Relic Cards:</strong> 5 total, of which at most 2 Active</li>
-            <li><strong>Lorium:</strong> your storage capacity (set by Influence)</li>
-            <li><strong>Captured Units:</strong> your Holding Capacity (open Holding Cells)</li>
+            <li><strong>Discovery Cards:</strong> down to your hand limit of 5.</li>
+            <li><strong>Relic Cards:</strong> down to your total limit of 5 (at most 2 Active).</li>
+            <li><strong>Lorium:</strong> down to your storage capacity.</li>
+            <li><strong>Captured Units:</strong> down to your Holding Capacity.</li>
           </ul>
-          <p>Remember this hits all players on all turns.</p>
+          <div class="note"><b>Designer's note.</b> You may need to discard surplus at the end of an opponent's turn if you lose Influence, gain cards, gain Lorium, or gain Captured Units that you cannot hold.</div>
         `
       },
       {
         id: "turn-reset",
-        title: "Reset & the First Player Marker",
-        tags: "reset cycle end first player marker initiative seize",
+        title: "Reset",
+        page: "17",
+        tags: "reset cycle end return cards hand",
         html: `
-          <p>After five rounds, every player picks up all Burned and Played Command Cards and returns them to hand. That is the <strong>Reset</strong>, and a new cycle begins.</p>
-          <p><strong>First Player Marker:</strong> it only changes hands when someone deliberately takes it — via the Negotiate <em>Initiative</em> action, the dedicated green Bonus Action, or another effect. It may move around several times in a cycle, but it is only ever <em>evaluated at the start of a cycle</em>. Whoever holds it then is First Player for all five rounds of that cycle, even if they lose the marker midway.</p>
-          <div class="note"><b>Why it matters.</b> Games rarely run past three cycles, so the marker may change hands only once or twice. Grabbing it just before a cycle ends can mean acting first in the final race to launch.</div>
+          <p>The current cycle ends when 5 rounds are over (every player has had 5 turns). All players then <strong>Reset</strong>: pick up all Burned and Played Command Cards and return them to your hand, so each player has all 10 again. A new cycle begins.</p>
+          <p>A Reset is the only action that happens outside of a player's turn.</p>
+        `
+      },
+      {
+        id: "turn-first-player",
+        title: "First Player Marker",
+        page: "15, 17",
+        tags: "first player marker initiative seize launch button cycle",
+        html: `
+          <p>Possession of the First Player Marker does not change unless another player deliberately seizes it — via the <strong>Initiative</strong> action on the Negotiate Command Card, the dedicated <strong>Green Bonus Action</strong>, or another game effect. Its new owner immediately places it in front of them.</p>
+          <p>It may change owners several times during a cycle, but it is only <strong>evaluated at the start of a new cycle</strong>: whoever possesses it then becomes First Player, and stays First Player for all five rounds of that cycle even if they lose the marker.</p>
+          <div class="note"><b>Rulebook note.</b> Because games don't usually last longer than three cycles, the First Player might only change once or twice. The marker could be crucial to claim at the right time, so you can act before your opponents as the game nears its conclusion.</div>
         `
       }
     ]

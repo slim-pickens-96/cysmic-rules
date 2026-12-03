@@ -1,0 +1,34 @@
+plugins { id "com.android.application" }
+
+android {
+    namespace "com.cysmic.rules"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.cysmic.rules"
+        minSdk 24
+        targetSdk 34
+        versionCode 2
+        versionName "1.1"
+    }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // The web app at the repository root is copied in as offline assets (see copyWebApp below).
+    sourceSets { main { assets.srcDirs += "$buildDir/generated/webapp" } }
+}
+
+// Bundle the rules app (the same files the website serves) into the APK, so it works with no internet.
+tasks.register("copyWebApp", Copy) {
+    def root = rootProject.projectDir.parentFile
+    from(root) {
+        include "index.html", "styles.css", "app.js", "data-*.js", "icons/**"
+    }
+    into "$buildDir/generated/webapp/www"
+}
+preBuild.dependsOn "copyWebApp"
